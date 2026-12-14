@@ -1,0 +1,35 @@
+{
+  "name": "vocabmixer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mix Japanese words into English pages for language learning",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "npm run build:data && wxt build && npm run package",
+    "build:data": "tsx scripts/build-en-ja-data.ts",
+    "build:firefox": "wxt build -b firefox",
+    "package": "tsx scripts/package-release.ts",
+    "zip": "npm run build",
+    "zip:firefox": "wxt zip -b firefox",
+    "compile": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "compromise": "^14.21.0",
+    "idb": "^8.0.4",
+    "wanakana": "^5.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.24",
+    "@types/dom-chromium-ai": "^0.0.13",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4",
+    "wxt": "^0.20.11"
+  }
+}

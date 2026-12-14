@@ -1,0 +1,7 @@
+{
+  "extends": "./.wxt/tsconfig.json",
+  "compilerOptions": {
+    "types": ["chrome", "dom-chromium-ai", "vitest/globals"]
+  },
+  "include": ["src/**/*", "scripts/**/*", "tests/**/*", ".wxt/**/*"]
+}

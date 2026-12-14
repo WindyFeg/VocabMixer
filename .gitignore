@@ -1,0 +1,11 @@
+node_modules
+.output
+.wxt
+dist
+release/chrome
+release/*.zip
+*.local
+.DS_Store
+public/data/en-ja/dictionary.json
+public/data/en-ja/characters.json
+scripts/.cache

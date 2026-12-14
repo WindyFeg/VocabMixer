@@ -1,0 +1,149 @@
+:root {
+  color-scheme: light;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #1d1a16;
+  background: #f7f5f1;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 20px 80px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  border-bottom: 1px solid #ddd4c6;
+  padding-bottom: 6px;
+}
+
+section {
+  background: #fffdf8;
+  border: 1px solid #e4dccf;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 16px 0;
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+input[type='number'],
+input[type='text'],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin-top: 4px;
+  padding: 6px 8px;
+  border: 1px solid #cfc5b5;
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+}
+
+textarea {
+  max-width: 100%;
+  font-family: ui-monospace, monospace;
+}
+
+fieldset {
+  border: 1px solid #e4dccf;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 12px;
+}
+
+.check input {
+  width: auto;
+  margin: 0;
+}
+
+.preview {
+  margin-top: 10px;
+  padding: 12px;
+  background: #f3eee5;
+  border-radius: 8px;
+}
+
+.vm-preview {
+  padding: 0 2px;
+}
+
+button {
+  border: 1px solid #cfc5b5;
+  background: #fff;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #2a6f97;
+  color: #fff;
+  border-color: #2a6f97;
+  margin-top: 8px;
+}
+
+button:hover {
+  filter: brightness(0.98);
+}
+
+.hint {
+  color: #6b645a;
+  font-size: 12px;
+}
+
+.error {
+  color: #9b2c2c;
+  font-size: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e4dccf;
+  text-align: left;
+  padding: 6px 4px;
+}
+
+kbd {
+  background: #eee8dc;
+  border-radius: 4px;
+  padding: 1px 5px;
+  border: 1px solid #d5cdbdd0;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+.row-actions {
+  margin-bottom: 8px;
+}

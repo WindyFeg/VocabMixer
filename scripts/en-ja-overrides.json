@@ -1,0 +1,634 @@
+{
+  "school": [
+    {
+      "id": "1334880",
+      "written": "学校",
+      "reading": "がっこう",
+      "wordType": "noun",
+      "meanings": ["school"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "student": [
+    {
+      "id": "1326540",
+      "written": "学生",
+      "reading": "がくせい",
+      "wordType": "noun",
+      "meanings": ["student"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "teacher": [
+    {
+      "id": "1432950",
+      "written": "先生",
+      "reading": "せんせい",
+      "wordType": "noun",
+      "meanings": ["teacher", "master", "doctor"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "book": [
+    {
+      "id": "1260670",
+      "written": "本",
+      "reading": "ほん",
+      "wordType": "noun",
+      "meanings": ["book"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "water": [
+    {
+      "id": "1423310",
+      "written": "水",
+      "reading": "みず",
+      "wordType": "noun",
+      "meanings": ["water"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "food": [
+    {
+      "id": "1421850",
+      "written": "食べ物",
+      "reading": "たべもの",
+      "wordType": "noun",
+      "meanings": ["food"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "eat": [
+    {
+      "id": "1577100",
+      "written": "食べる",
+      "reading": "たべる",
+      "wordType": "verb",
+      "inflection": "v1",
+      "meanings": ["to eat"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "drink": [
+    {
+      "id": "1326980",
+      "written": "飲む",
+      "reading": "のむ",
+      "wordType": "verb",
+      "inflection": "v5m",
+      "meanings": ["to drink"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "go": [
+    {
+      "id": "1578850",
+      "written": "行く",
+      "reading": "いく",
+      "wordType": "verb",
+      "inflection": "v5k-s",
+      "meanings": ["to go"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "come": [
+    {
+      "id": "1547720",
+      "written": "来る",
+      "reading": "くる",
+      "wordType": "verb",
+      "inflection": "vk",
+      "meanings": ["to come"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "see": [
+    {
+      "id": "1259290",
+      "written": "見る",
+      "reading": "みる",
+      "wordType": "verb",
+      "inflection": "v1",
+      "meanings": ["to see", "to look", "to watch"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "look": [
+    {
+      "id": "1259290",
+      "written": "見る",
+      "reading": "みる",
+      "wordType": "verb",
+      "inflection": "v1",
+      "meanings": ["to see", "to look", "to watch"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "read": [
+    {
+      "id": "1358280",
+      "written": "読む",
+      "reading": "よむ",
+      "wordType": "verb",
+      "inflection": "v5m",
+      "meanings": ["to read"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "write": [
+    {
+      "id": "1443060",
+      "written": "書く",
+      "reading": "かく",
+      "wordType": "verb",
+      "inflection": "v5k",
+      "meanings": ["to write"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "speak": [
+    {
+      "id": "1221650",
+      "written": "話す",
+      "reading": "はなす",
+      "wordType": "verb",
+      "inflection": "v5s",
+      "meanings": ["to speak", "to talk"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "talk": [
+    {
+      "id": "1221650",
+      "written": "話す",
+      "reading": "はなす",
+      "wordType": "verb",
+      "inflection": "v5s",
+      "meanings": ["to speak", "to talk"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "buy": [
+    {
+      "id": "1457840",
+      "written": "買う",
+      "reading": "かう",
+      "wordType": "verb",
+      "inflection": "v5u",
+      "meanings": ["to buy"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "sell": [
+    {
+      "id": "1454780",
+      "written": "売る",
+      "reading": "うる",
+      "wordType": "verb",
+      "inflection": "v5r",
+      "meanings": ["to sell"],
+      "level": "N4",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "house": [
+    {
+      "id": "1217540",
+      "written": "家",
+      "reading": "いえ",
+      "wordType": "noun",
+      "meanings": ["house", "home"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "home": [
+    {
+      "id": "1217540",
+      "written": "家",
+      "reading": "いえ",
+      "wordType": "noun",
+      "meanings": ["house", "home"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "friend": [
+    {
+      "id": "1271250",
+      "written": "友達",
+      "reading": "ともだち",
+      "wordType": "noun",
+      "meanings": ["friend"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "time": [
+    {
+      "id": "1315490",
+      "written": "時間",
+      "reading": "じかん",
+      "wordType": "noun",
+      "meanings": ["time", "hour"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "day": [
+    {
+      "id": "1582910",
+      "written": "日",
+      "reading": "ひ",
+      "wordType": "noun",
+      "meanings": ["day", "sun"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "year": [
+    {
+      "id": "1326580",
+      "written": "年",
+      "reading": "とし",
+      "wordType": "noun",
+      "meanings": ["year", "age"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "person": [
+    {
+      "id": "1582910",
+      "written": "人",
+      "reading": "ひと",
+      "wordType": "noun",
+      "meanings": ["person", "people"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "people": [
+    {
+      "id": "1582910",
+      "written": "人",
+      "reading": "ひと",
+      "wordType": "noun",
+      "meanings": ["person", "people"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "work": [
+    {
+      "id": "1316680",
+      "written": "仕事",
+      "reading": "しごと",
+      "wordType": "noun",
+      "meanings": ["work", "job"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "job": [
+    {
+      "id": "1316680",
+      "written": "仕事",
+      "reading": "しごと",
+      "wordType": "noun",
+      "meanings": ["work", "job"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "money": [
+    {
+      "id": "1316840",
+      "written": "お金",
+      "reading": "おかね",
+      "wordType": "noun",
+      "meanings": ["money"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "car": [
+    {
+      "id": "1316560",
+      "written": "車",
+      "reading": "くるま",
+      "wordType": "noun",
+      "meanings": ["car", "vehicle"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "train": [
+    {
+      "id": "1175570",
+      "written": "電車",
+      "reading": "でんしゃ",
+      "wordType": "noun",
+      "meanings": ["train", "electric train"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "station": [
+    {
+      "id": "1222810",
+      "written": "駅",
+      "reading": "えき",
+      "wordType": "noun",
+      "meanings": ["railway station", "station"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "city": [
+    {
+      "id": "1423310",
+      "written": "街",
+      "reading": "まち",
+      "wordType": "noun",
+      "meanings": ["town", "city", "street"],
+      "level": "N4",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "town": [
+    {
+      "id": "1423310",
+      "written": "町",
+      "reading": "まち",
+      "wordType": "noun",
+      "meanings": ["town", "block", "street"],
+      "level": "N4",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "country": [
+    {
+      "id": "1423310",
+      "written": "国",
+      "reading": "くに",
+      "wordType": "noun",
+      "meanings": ["country", "nation"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "language": [
+    {
+      "id": "1213130",
+      "written": "言葉",
+      "reading": "ことば",
+      "wordType": "noun",
+      "meanings": ["language", "word"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "word": [
+    {
+      "id": "1213130",
+      "written": "言葉",
+      "reading": "ことば",
+      "wordType": "noun",
+      "meanings": ["language", "word"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "japan": [
+    {
+      "id": "1463770",
+      "written": "日本",
+      "reading": "にほん",
+      "wordType": "noun",
+      "meanings": ["Japan"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "english": [
+    {
+      "id": "1188450",
+      "written": "英語",
+      "reading": "えいご",
+      "wordType": "noun",
+      "meanings": ["English (language)"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "japanese": [
+    {
+      "id": "1464050",
+      "written": "日本語",
+      "reading": "にほんご",
+      "wordType": "noun",
+      "meanings": ["Japanese (language)"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "big": [
+    {
+      "id": "1417310",
+      "written": "大きい",
+      "reading": "おおきい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["big", "large"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "small": [
+    {
+      "id": "1389480",
+      "written": "小さい",
+      "reading": "ちいさい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["small", "little"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "good": [
+    {
+      "id": "1582160",
+      "written": "良い",
+      "reading": "よい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["good", "excellent"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "new": [
+    {
+      "id": "1365480",
+      "written": "新しい",
+      "reading": "あたらしい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["new"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "old": [
+    {
+      "id": "1264430",
+      "written": "古い",
+      "reading": "ふるい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["old", "aged"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "beautiful": [
+    {
+      "id": "1223290",
+      "written": "美しい",
+      "reading": "うつくしい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["beautiful", "pretty"],
+      "level": "N3",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "happy": [
+    {
+      "id": "1400670",
+      "written": "嬉しい",
+      "reading": "うれしい",
+      "wordType": "adjective",
+      "inflection": "adj-i",
+      "meanings": ["happy", "glad"],
+      "level": "N3",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "love": [
+    {
+      "id": "1234100",
+      "written": "愛",
+      "reading": "あい",
+      "wordType": "noun",
+      "meanings": ["love", "affection"],
+      "level": "N3",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "look for": [
+    {
+      "id": "1326540",
+      "written": "探す",
+      "reading": "さがす",
+      "wordType": "verb",
+      "inflection": "v5s",
+      "meanings": ["to search for", "to look for"],
+      "level": "N3",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "post office": [
+    {
+      "id": "1443060",
+      "written": "郵便局",
+      "reading": "ゆうびんきょく",
+      "wordType": "phrase",
+      "meanings": ["post office"],
+      "level": "N5",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ],
+  "far from home": [
+    {
+      "id": "override:far-from-home",
+      "written": "家から遠い",
+      "reading": "いえからとおい",
+      "wordType": "phrase",
+      "meanings": ["far from home"],
+      "level": "N4",
+      "isCommon": true,
+      "isLoanword": false
+    }
+  ]
+}

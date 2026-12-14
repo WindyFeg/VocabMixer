@@ -1,0 +1,12 @@
+VocabMixer 0.1.0 — Chrome install
+
+Load unpacked (personal use)
+1. Open chrome://extensions
+2. Turn on Developer mode
+3. Click "Load unpacked"
+4. Select this folder:
+   release/chrome
+
+GitHub Release
+- Upload: vocabmixer-0.1.0-chrome.zip
+- Users unzip it, then Load unpacked on the unzipped folder

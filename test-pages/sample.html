@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>VocabMixer sample page</title>
+    <style>
+      body {
+        font-family: Georgia, serif;
+        max-width: 720px;
+        margin: 40px auto;
+        line-height: 1.6;
+        padding: 0 16px;
+      }
+      nav a {
+        margin-right: 12px;
+      }
+      code {
+        background: #eee;
+        padding: 2px 4px;
+      }
+      .vi {
+        font-family: system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <h1>Learning Japanese while reading</h1>
+    <p>
+      I go to school every day. The school is far from home, so I take the train.
+      My friend likes to read a book and drink water after class.
+    </p>
+    <p>
+      Yesterday I did not go to the post office. Today I am looking for a new book
+      about Japan. The teacher said the food was beautiful and the people were happy.
+    </p>
+    <p>
+      Click a replaced word once to see English, click again for the meaning popup,
+      click again to return to Japanese. Inside this
+      <a href="https://example.com">school link</a>, use Option/Alt+click.
+    </p>
+
+    <h2>Code should not change</h2>
+    <pre><code>const school = "school";
+console.log(school);</code></pre>
+
+    <h2>Vietnamese paragraph (should be skipped)</h2>
+    <p class="vi" lang="vi">
+      Tôi đang đi học ở trường. Trường học ở xa nhà. Đây là đoạn tiếng Việt để kiểm tra bộ lọc ngôn ngữ.
+    </p>
+
+    <h2>Dynamic content</h2>
+    <button type="button" id="append">Append English paragraph</button>
+    <div id="more"></div>
+
+    <script>
+      document.getElementById('append').onclick = () => {
+        const p = document.createElement('p');
+        p.textContent =
+          'A new student came to school and wanted to buy a small car with money from work.';
+        document.getElementById('more').appendChild(p);
+      };
+    </script>
+  </body>
+</html>
